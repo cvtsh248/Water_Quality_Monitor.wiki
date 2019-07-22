@@ -1,0 +1,1 @@
+This project will monitor the changes in water quality over time. This is achieved through taking multiple readings and then calculating the standard deviation of the data. Should the value of the water change by greater than 3σ, the sensor system will warn the user. From a mathematical standpoint, a difference greater than 3σ is considered an anomaly.  
