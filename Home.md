@@ -1,5 +1,8 @@
 This wiki will contain further information regarding Water_Quality_Monitor.
 
+### Background information
+[Operational Principle](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Operational-Principle)
+
 ### Setup
 [Main Board](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board)
 
@@ -8,3 +11,5 @@ This wiki will contain further information regarding Water_Quality_Monitor.
 [Turbidity Sensor](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Turbidity-Sensor)
 
 [Software Setup](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Software)
+
+### Usage
