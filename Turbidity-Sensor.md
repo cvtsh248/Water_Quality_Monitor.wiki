@@ -2,7 +2,9 @@
 
 [Turbidity](https://en.wikipedia.org/wiki/Turbidity) refers to the cloudiness of water. A high turbidity can indicate the presence of bacteria, or undissolved chemical contaminants. To measure the cloudiness of water, one needs to identify how much light passes through the water. The more light that passes through, the less cloudy the water. One can use a light dependent resistor (LDR) as the "eye" that will "see" the light, and a red LED as a light source. The light source will be placed perpendicular to the LDR on a flat surface. The water should flow between the light source and the LDR. 
 
-In terms of operation, the sensor should be dipped in water, and for that reason, it must be waterproofed.
+In terms of operation, the sensor should be dipped in water, and for that reason, it must be waterproofed. 
+
+Note that the sensor must be connected to the [main board](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board) in order to work. The main board is the board that interfaces the sensors with the Arduino and contains much of the hardware required for the sensors. Build instructions can be found in the wiki.
 
 An image of the sensor can be seen below:
 
