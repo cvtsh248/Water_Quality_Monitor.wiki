@@ -1,2 +1,2 @@
 # Background
-[Total Dissolved Solids (TDS)](https://en.wikipedia.org/wiki/Total_dissolved_solids) is a measurement of the organic and inorganic content dissolved in water. A high TDS can indicate the presence of chemical contaminants, or simply a high mineral content.  
+[Total Dissolved Solids (TDS)](https://en.wikipedia.org/wiki/Total_dissolved_solids) is a measurement of the organic and inorganic content dissolved in water. A high TDS can indicate the presence of chemical contaminants, or simply a high mineral content. 
