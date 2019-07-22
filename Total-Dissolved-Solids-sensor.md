@@ -4,5 +4,16 @@
 The TDS of water can be identified by measuring its conductivity. So, one can just treat water like a resistor. To measure resistance, one can build a voltage divider.
 
 # Building instructions
+The materials required are as follows:
+* Plug with 2 functional prongs
+* Wire cutter/stripper
+* Craft knife
+* Crimp terminal, the type that fits into a female header (if not available, soldering iron and two male jumper wires).
+* Heat shrink tubing
 
-
+The instructions are as follows:
+1. Cut the wire of the plug, such that you have at least 10 cm of wire sticking out of the plug.
+2. Remove some of the jacket around the two wires inside it.
+3. Strip the two wires inside.
+4. Crimp the wire, or alternatively, cut the male jumper wires, strip the ends that have not been crimped and solder them to the stripped ends of the two wires attached to the plug.
+5. Put heat shrink tubing on the joints
