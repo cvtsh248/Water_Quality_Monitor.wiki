@@ -1,0 +1,1 @@
+It is quite simple to set up the software. One just needs the processing IDE and the Arduino IDE to do so. [WIP]
