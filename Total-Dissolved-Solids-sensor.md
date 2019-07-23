@@ -1,7 +1,7 @@
 # Background
 [Total Dissolved Solids (TDS)](https://en.wikipedia.org/wiki/Total_dissolved_solids) is a measurement of the organic and inorganic content dissolved in water. A high TDS can indicate the presence of chemical contaminants, or simply a high mineral content. 
 
-The TDS of water can be identified by measuring its conductivity. So, one can just treat water like a resistor. To measure resistance, one can build a voltage divider.
+The TDS of water can be identified by measuring its conductivity. So, you can just treat water like a resistor. To measure resistance, one can build a voltage divider.
 
 Note that the sensor must be connected to the [main board](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board) in order to work. The main board is the board that interfaces the sensors with the Arduino and contains much of the hardware required for the sensors. Build instructions can be found in the wiki.
 
