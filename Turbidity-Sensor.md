@@ -4,7 +4,7 @@
 
 In terms of operation, the sensor should be dipped in water, and for that reason, it must be waterproofed. 
 
-Note that the sensor must be connected to the [main board](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board) in order to work. The main board is the board that interfaces the sensors with the Arduino and contains much of the hardware required for the sensors. Build instructions can be found in the wiki.
+Note that the sensor must be connected to the [main board](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board) in order to work. The main board is the board that interfaces the sensors with the Arduino and contains much of the hardware required for the sensors to function. The sensors are incomplete without it. Building instructions for it can be found [here](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board).
 
 An image of the sensor can be seen below:
 
