@@ -1,1 +1,1 @@
-It is quite simple to set up the software. One just needs the processing IDE and the Arduino IDE to do so. [WIP]
+In order to set up the software, one needs the Arduino IDE and the Processing IDE. In terms of libraries, you will need t
