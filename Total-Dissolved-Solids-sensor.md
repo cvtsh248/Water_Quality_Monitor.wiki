@@ -3,7 +3,7 @@
 
 The TDS of water can be identified by measuring its conductivity. So, you can just treat water like a resistor. To measure resistance, one can build a voltage divider.
 
-Note that the sensor must be connected to the [main board](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board) in order to work. The main board is the board that interfaces the sensors with the Arduino and contains much of the hardware required for the sensors to function.
+Note that the sensor must be connected to the [main board](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board) in order to work. The main board is the board that interfaces the sensors with the Arduino and contains much of the hardware required for the sensors to function. The sensors are incomplete without it. Building instructions for it can be found [here](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board).
 
 # Building instructions
 The materials required are as follows:
