@@ -3,4 +3,4 @@ Calibration for the sensors is recommended, but not entirely necessary given tha
 The calibration process for the sensors is shown below
 
 ## TDS sensor
-For calibrating the TDS sensor, you just need some plain salt (uniodised, with no clumping agents)
+For calibrating the TDS sensor, you just need some plain salt (with no clumping agents or iodine) and some distilled water. The process is as follows:
