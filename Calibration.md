@@ -9,8 +9,9 @@ First, make five water based solutions with different concentrations of the comp
 
 I have written a c++ [script](https://github.com/cvtsh248/Water_Quality_Monitor/tree/master/Calibration) (this can be found in the folder called "Calibration") that returns a formula given 5 coordinates. The folder contains a compiled version and the raw script. You can either run the compiled version or just compile the script yourself. Once you have run the script, you will be prompted to type in an X value. For this X value, type in the sensor reading that you received. Then you will be prompted to type in a Y value. For this, type in the corresponding concentration of the compound in ppm. The program will keep prompting you for X and Y values until you have entered a total of 5 coordinates.
 
-The program will then return the gradient, constant and formula for the line created by the relationship between the sensor and the concentration. Now, go to the front end script, (Front_End.pde) and comment out/remove lines 119, 179 and 181. Then un-comment lines, 120, 180 and 182. Follow the instructions given after the semicolons at lines 120, 180 and 182. 
+The program will then return the gradient, constant and formula for the line created by the relationship between the sensor and the concentration. Now, go to the front end script, (Front_End.pde) and comment out/remove lines 119, 179 and 181. Then un-comment lines 120, 180 and 182. Follow the instructions given after the semicolons at lines 120, 180 and 182. 
 
 And that's all there is to calibrating the TDS sensor.
 
 ## Turbidity sensor 
+The turbidity sensor can be calibrated in the same way as the TDS sensor, except the 5 solutions will have to be of different turbidity values (usually in NTU). Also, instead of commenting out/removing lines 119, 179 and 181, comment out and remove lines 140, 190 and 192. Instead of un-commenting lines 120, 180 and 182, un-comment lines 141, 191 and 193. Follow the instructions given after the semicolons at lines 141, 191 and 193. 
