@@ -12,5 +12,7 @@ This wiki will contain further information regarding Water_Quality_Monitor.
 
 [Software Setup](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Software)
 
+[Calibration (optional)](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Calibration)
+
 ### Usage
 [Usage of the system](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Usage-of-the-system)
