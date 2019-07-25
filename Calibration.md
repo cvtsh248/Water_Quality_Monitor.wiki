@@ -17,9 +17,9 @@ Now you need to find the approximate equation for your data. This should be pret
 
 Once you have found the equation, you need to edit Front_End.pde. 
 
-The program will then return the gradient, constant and formula for the line created by the relationship between the sensor and the concentration. Now, go to the front end script, (Front_End.pde) and comment out/remove lines 119, 179 and 181. Then un-comment lines 120, 180 and 182. Follow the instructions given after the semicolons at lines 120, 180 and 182. 
+Look at lines 119 to 122 and 183 to 190 (in Front_End.pde) for more information about what to edit.
 
 And that's all there is to calibrating the TDS sensor.
 
 ## Turbidity sensor 
-The turbidity sensor can be calibrated in the same way as the TDS sensor, except the 5 solutions will have to be of different turbidity values (usually in NTU). Also, instead of commenting out/removing lines 119, 179 and 181, comment out and remove lines 140, 190 and 192. Instead of un-commenting lines 120, 180 and 182, un-comment lines 141, 191 and 193. Follow the instructions given after the semicolons at lines 141, 191 and 193. 
+The turbidity sensor can be calibrated in the same way as the TDS sensor, except the 5 solutions will have to be of different turbidity values (usually in NTU). Also, look at lines 142 to 145 and 198 to 206 for more information about what to edit.
