@@ -14,5 +14,7 @@ This wiki will contain further information regarding Water_Quality_Monitor.
 
 [Calibration (optional)](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Calibration)
 
+[Electronics Protection from Water]
+
 ### Usage
 [Usage of the system](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Usage-of-the-system)
