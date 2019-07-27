@@ -1,0 +1,1 @@
+For the sake of protecting your electronics, I would recommend putting all your electronics in a box, and drilling a few holes in it for the probes to come out from. 
