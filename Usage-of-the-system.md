@@ -1,6 +1,8 @@
 # Taking Readings and evaluating the front end's output
 At least one reading should be taken everyday. This system works on standard deviation, so the more readings you take, the more accurate the system will be at reporting significant changes in your water. For more information, click [here](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Operational-Principle).
 
+You will first need to fill up a glass with the water you want to take the reading from, and drop the Total Dissolved Solids (TDS) sensor and Turbidity sensor in the glass.
+
 To take a reading, press the button labelled, "Data" three times to get the most recent data. Every time you press the button, you will notice that the LED on the turbidity sensor will turn on. Wait for the LED to turn off before you press "Data" again. Then, press the save button, to save the data to your disk. For the first 10 to 15 readings, there will be false triggers. So, if you see "Abnormal: true" just ignore it (for the first 10 to 15 readings).  
 
 If there is a significant change in a sensor reading, you will see the text "Abnormal: true". In terms of taste or look, the water may not seem very different to us, but these sensors are definitely more sensitive than human tongues or eyes. 
