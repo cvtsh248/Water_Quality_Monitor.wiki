@@ -2,6 +2,7 @@ This wiki will contain further information regarding Water_Quality_Monitor.
 
 ### Background information
 [Operational Principle](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Operational-Principle)
+[Microcontroller and reference voltage])(https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Microcontroller-and-Analog-Reference-Voltage)
 
 ### Setup
 [Main Board](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Main-Board)
