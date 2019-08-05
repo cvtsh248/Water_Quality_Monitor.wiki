@@ -1,0 +1,1 @@
+This program does not use the default 5v reference voltage of the Arduino, but rather a built-in internal reference voltage of 1.1v on the Arduino Uno (ATMEGA328P). If you wish to use another microcontroller take note of this.
