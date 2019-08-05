@@ -24,4 +24,4 @@ This wiki will contain further information regarding Water_Quality_Monitor.
 [Sensor care](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Sensor-care)
 
 ### Miscellaneous
-[]
+[Troubleshooting](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Troubleshooting)
