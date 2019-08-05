@@ -22,3 +22,6 @@ This wiki will contain further information regarding Water_Quality_Monitor.
 [Usage of the system](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Usage-of-the-system)
 
 [Sensor care](https://github.com/cvtsh248/Water_Quality_Monitor/wiki/Sensor-care)
+
+### Usage
+[Miscellaneous]
